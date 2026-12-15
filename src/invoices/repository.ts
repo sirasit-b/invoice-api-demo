@@ -8,7 +8,6 @@ const invoices: Invoice[] = [
     items: [{ description: "Hosting", quantity: 2, unitPrice: 50000 }],
     discount: 10000,
     status: "paid",
-    isPaid: true,
   },
   {
     id: "INV-001",
@@ -17,7 +16,6 @@ const invoices: Invoice[] = [
     items: [{ description: "Support", quantity: 1, unitPrice: 120000 }],
     discount: 0,
     status: "unpaid",
-    isPaid: false,
   },
 ];
 
