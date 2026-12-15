@@ -15,6 +15,4 @@ export interface Invoice {
   /** Discount in satang. */
   discount: number;
   status: PaymentStatus;
-  /** @deprecated use `status` */
-  isPaid: boolean;
 }
