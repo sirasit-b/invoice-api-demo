@@ -13,6 +13,6 @@ export interface Totals {
 export function calculateTotals(invoice: Invoice): Totals {
   const subtotal = invoice.items.reduce((sum, item) => sum + item.quantity * item.unitPrice, 0);
   const discount = Math.min(invoice.discount, subtotal);
-  const vat = Math.round(((subtotal - discount) * VAT_PERCENT) / 100);
+  const vat = Math.floor(((subtotal - discount) * VAT_PERCENT) / 100);
   return { subtotal, discount, vat, total: subtotal - discount + vat };
 }
