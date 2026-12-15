@@ -11,6 +11,7 @@ export function renderReceipt(invoice: Invoice): string {
     ...invoice.items.map((i) => `${i.description} x${i.quantity}  ${baht(i.quantity * i.unitPrice)}`),
     `Discount: -${baht(totals.discount)}`,
     `VAT: ${baht(totals.vat)}`,
+    `Status: ${invoice.isPaid ? "PAID" : "UNPAID"}`,
     `Total: ${baht(totals.total)} THB`,
   ].join("\n");
 }
